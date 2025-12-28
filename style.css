@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Share+Tech&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body{
+    position: relative;
+}
+
+span{
+    position: absolute;
+    display: inline-block;
+    right: 10vw;
+    width: 25vw;
+    border: 1px solid red;
+}
+
+span h4{
+    font-family: "Share Tech", sans-serif; 
+    color: #5d5c5c;
+    font-size: 2em;
+    margin-top: -1vh;  
+}
+.X-score, .O-score{
+    font-family: "Nunito", sans-serif;
+    font-size: larger;
+    font-weight: 600;
+    margin-left: 3vw;
+    margin-top: -6vh;
+
+}
+#container{
+    width: 30vw;
+    margin: auto;
+    position: absolute;
+    top:40vh;
+    left: 35%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+
+}
+.case{
+    height: 6vh;
+    border: 1px solid #bbb6b6;
+}
+
+button{
+   font-family: "Share Tech", sans-serif; 
+   width: 20vw;
+   height: 8vh;
+   border-radius: 8px; 
+   font-size: 2em;
+   cursor: pointer;
+}
+.play{
+    background-color: rgb(91, 223, 91);
+    color: white;
+    border: 1px solid rgb(91, 223, 91);
+}
+.replay{
+    background-color: white;
+    color:rgb(91, 223, 91);
+    border: 1px solid rgb(91, 223, 91);
+    position: absolute;
+    top: 64vh;
+    left: 40vw;
+}
+
+.replay:hover{
+    background-color: rgb(91, 223, 91);
+    color:white;
+    border: 1px solid rgb(91, 223, 91);
+    transition: 1.3s ease;
+}
